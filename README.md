@@ -45,7 +45,7 @@ I'm a passionate Software Engineering student with a strong interest in software
 - ChatGPT
 - Google AI Tools
 - Canva AI
-- Google Stitch (AI-assisted UI Design & Development)
+- Google Stitch , Visily-AI (AI-assisted UI Design & Development)
 ---
 
 # 📌 Featured Projects
@@ -88,7 +88,7 @@ A UI/UX prototype for an online healthcare platform that enables users to book a
 
 ---
 
-## 💸 Expense Tracker (FinGuard AI) ~ AI-Powered Expense Tracker
+## 💸 Expense Tracker (FinGuard AI ~ AI-Powered Expense Tracker)
 
 It is a UI/UX prototype design for an AI-powered expense tracker. It focuses on the user interface, user flow, and interactive prototype, rather than backend development or database implementation. The design was created using Visily and Figma to present a clean and modern mobile app experience.
 
