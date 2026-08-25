@@ -94,9 +94,9 @@ It is a UI/UX prototype design for an AI-powered expense tracker. It focuses on 
 
 **Tools**
 
-`Visily -- for AI-generated UI design
-Figma –- for editing and prototyping
-Prototype editing tools –- for interaction and flow adjustments` 
+`Visily -- for AI-generated UI design`
+`Figma –- for editing and prototyping`
+`Prototype editing tools –- for interaction and flow adjustments` 
 
 ---
 
