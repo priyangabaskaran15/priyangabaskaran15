@@ -19,7 +19,7 @@ I'm a passionate Software Engineering student with a strong interest in software
 - Java
 - Python
   
-### Computer Fundamentals 
+### Computer Fundamentals 💻
 
 - OOPS(Object Oriented Programming)
 - SQL 
@@ -29,7 +29,7 @@ I'm a passionate Software Engineering student with a strong interest in software
 - HTML
 - CSS
 
-### 🎨 UI/UX Design
+###  UI/UX Design 🎨
 
 - Figma 
 - Canva
