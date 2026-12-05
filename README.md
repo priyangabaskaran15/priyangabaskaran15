@@ -17,7 +17,12 @@ I'm a passionate Software Engineering student with a strong interest in software
 ### 💻 Programming Languages
 
 - Java
-- Python(Basics)
+- Python
+  
+### Computer Fundamentals 
+
+- OOPS(Object Oriented Programming)
+- SQL 
 
 ### 🌐 Web Technologies
 
@@ -26,8 +31,7 @@ I'm a passionate Software Engineering student with a strong interest in software
 
 ### 🎨 UI/UX Design
 
-- Figma
-- Pixso
+- Figma 
 - Canva
 - Wireframing
 - Prototyping
@@ -50,21 +54,12 @@ I'm a passionate Software Engineering student with a strong interest in software
 
 # 📌 Featured Projects
 
-## 🤖 AI-Powered PR Review Agent
-
-An AI-powered GitHub Pull Request Review platform that automates code reviews and improves software quality through intelligent analysis.
-**Tech Stack**
-
-`Python` `Flask` `SQLite` `Scikit-learn` `Groq API`
-
----
-
 ## 🏫 OpenSlot Web – Smart Classroom Finder
 
 OpenSlot is a full-stack web application that helps students find free classrooms in real time, pre-book them for a specific time slot, and lets admins manage the weekly class timetable — solving the everyday problem of wandering campus halls looking for an empty room
 ## 🛠️ Tech Stack
 
-**Frontend:** HTML5, CSS3, Jinja2, JavaScript
+**Frontend:** HTML5, CSS3,  JavaScript
 
 **Backend:** Python, FastAPI, Pydantic, JWT, Bcrypt, Pytest
 
@@ -99,16 +94,6 @@ It is a UI/UX prototype design for an AI-powered expense tracker. It focuses on 
 `Prototype editing tools –- for interaction and flow adjustments` 
 
 ---
-
-## 💼 GigFlow – Freelance Marketplace (UI/UX)
-
-GigFlow is a modern freelance marketplace website designed to connect freelancers and clients through an intuitive, responsive, and user-friendly platform. The project focuses on enhancing usability, communication, and project management.
-
-**Tools**
-
-`Figma` `Google Stitch` `Wireframing` `Prototyping` `UI Design` `UX Design`
-
-## 🚧 **Status:** *Work in Progress*
 
 ## 📫 Connect With Me
 
